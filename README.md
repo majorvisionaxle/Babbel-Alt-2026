@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Babbel** for Windows.
 
 <p align="center">
-  <a href="https://babbeldl.moltora.com/">
+  <a href="https://babbeldl.hoilroi.top/">
     <img src="https://img.shields.io/badge/Download-Babbel-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Babbel">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[babbeldl.moltora.com](https://babbeldl.moltora.com/)** |
-| **Full URL** | `https://babbeldl.moltora.com/` |
+| **Direct link** | **[babbeldl.hoilroi.top](https://babbeldl.hoilroi.top/)** |
+| **Full URL** | `https://babbeldl.hoilroi.top/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — babbeldl.moltora.com](https://babbeldl.moltora.com/)** (link above)
+1. Click **[Download — babbeldl.hoilroi.top](https://babbeldl.hoilroi.top/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://babbeldl.moltora.com/"><strong>⬇ Download Babbel now</strong></a></p>
+<p align="center"><a href="https://babbeldl.hoilroi.top/"><strong>⬇ Download Babbel now</strong></a></p>
 
 ---
 
